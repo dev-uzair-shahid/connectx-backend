@@ -5,12 +5,10 @@ src/generated/
 generated/
 *.log
 *.tsbuildinfo
-.env
-.env.*
 !.env.example
 .DS_Store
 .idea/
-.vscode/*
 uploads/
 
 /generated/prisma
+config.bat
